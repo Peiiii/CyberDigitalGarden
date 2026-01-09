@@ -11,16 +11,19 @@ export enum PlantShape {
   ROSE = 'ROSE',
   SPHERE = 'SPHERE',
   CRYSTAL = 'CRYSTAL',
-  PEONY = 'PEONY', // New: Multi-layered petals
-  BELL = 'BELL',  // New: Hanging flowers
-  FAN = 'FAN'     // New: Fan-like structure
+  PEONY = 'PEONY',
+  BELL = 'BELL',
+  FAN = 'FAN'
 }
 
 export enum LeafShape {
-  POINTED = 'POINTED',
-  ROUNDED = 'ROUNDED',
-  SERRATED = 'SERRATED',
-  LONG = 'LONG',
+  OVAL = 'OVAL',           // 椭圆
+  HEART = 'HEART',         // 心形
+  LANCEOLATE = 'LANCE',    // 披针形 (长尖)
+  PALMATE = 'PALMATE',     // 掌状 (如枫叶)
+  PINNATE = 'PINNATE',     // 羽状 (如蕨类)
+  NEEDLE = 'NEEDLE',       // 针状 (如松针)
+  ROUNDED = 'ROUNDED',     // 圆形
   NONE = 'NONE'
 }
 
@@ -32,12 +35,12 @@ export interface PlantSpecies {
   leafShape: LeafShape;
   primaryColor: string;
   glowColor: string;
-  leafColor: string; // New: Specific leaf color
+  leafColor: string;
   maxHeight: number;
   leafCount: number;
   growthRate: number;
   petals: number;
-  petalLayers?: number; // New: For complex flowers
+  petalLayers?: number;
   bioluminescence: boolean;
 }
 
