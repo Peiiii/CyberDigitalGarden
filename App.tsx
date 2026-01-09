@@ -36,7 +36,7 @@ const App: React.FC = () => {
     selectedSpecies: SPECIES[0].id,
     windSpeed: 0.5,
     dayCycle: 0.35,
-    sunIntensity: 1.5,
+    sunIntensity: 2.4, // Set to 2.4 so (2.4 * 25) = 60% in the UI
     isAutoGrowing: true
   });
 
@@ -126,7 +126,6 @@ const App: React.FC = () => {
           <color attach="background" args={['#050100']} />
           <fog attach="fog" args={['#050100', 20, 70]} />
           
-          {/* Increased ambient light to compensate for removal of Environment preset reflections */}
           <ambientLight intensity={0.6} />
           
           <directionalLight 

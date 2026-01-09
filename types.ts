@@ -13,17 +13,21 @@ export enum PlantShape {
   CRYSTAL = 'CRYSTAL',
   PEONY = 'PEONY',
   BELL = 'BELL',
-  FAN = 'FAN'
+  FAN = 'FAN',
+  BAMBOO = 'BAMBOO',
+  SUNFLOWER = 'SUNFLOWER'
 }
 
 export enum LeafShape {
   OVAL = 'OVAL',           // 椭圆
   HEART = 'HEART',         // 心形
-  LANCEOLATE = 'LANCE',    // 披针形 (长尖)
-  PALMATE = 'PALMATE',     // 掌状 (如枫叶)
-  PINNATE = 'PINNATE',     // 羽状 (如蕨类)
-  NEEDLE = 'NEEDLE',       // 针状 (如松针)
+  LANCEOLATE = 'LANCE',    // 披针形
+  PALMATE = 'PALMATE',     // 掌状
+  PINNATE = 'PINNATE',     // 羽状
+  NEEDLE = 'NEEDLE',       // 针状
   ROUNDED = 'ROUNDED',     // 圆形
+  FAN = 'FAN',             // 扇形 (银杏)
+  SERRATED = 'SERRATED',   // 锯齿形
   NONE = 'NONE'
 }
 
